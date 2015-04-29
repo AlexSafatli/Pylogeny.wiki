@@ -9,7 +9,7 @@ This example showcases finding the log-likelihood for a tree involving taxa foun
 
     from pylogeny.tree import tree
     from pylogeny.alignment import phylipFriendlyAlignment as alignment
-    from pylogeny.scoring import *
+    from pylogeny.scoring import getLogLikelihood
     
     # to find the score, we need an alignment that is "Phylip friendly" (see import)
     a = alignment("al.fasta") # this file can be found in the /tests/ directory
