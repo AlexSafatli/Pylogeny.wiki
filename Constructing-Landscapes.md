@@ -17,4 +17,7 @@ A minimal example to demonstrate constructing a landscape from an alignment file
     # Explore around that tree.
     trees = lscape.exploreTree(lscape.getRoot())
 
-Our variable `trees` now holds a reference to a `treeSet` object that [stores a collection of trees](http://AlexSafatli.github.io/Pylogeny/pylogeny.tree.html#pylogeny.tree.treeSet). These trees are neighbors to the root node of the landscape.
+Our variable `trees` now holds a list of integers. These integers correspond to the names of new trees that have been added to the landscape. These trees are neighbors to the root node of the landscape. We could investigate the first tree that has been added by using the following code.
+
+    first = lscape.getTree(trees[0])
+    print first # print its Newick string
