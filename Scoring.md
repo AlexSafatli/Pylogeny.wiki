@@ -27,3 +27,7 @@ The above example generates a tree. If we already have a tree and we want to sco
     newick = "(((Brachyspira_hyodysenteriae_WA1_16S,Brachyspira_murdochii_DSM_12563_16S),((((Anaerofustis_stercorihominis_DSM_17244_16S,Eubacterium_yurii_subsp._margaretiae_ATCC_43715_16S),Syntrophothermus_lipocalidus_DSM_12680_16S),Pelobacter_carbinolicus_DSM_2380_16S),Treponema_vincentii_ATCC_35580_16S)),Brachyspira_pilosicoli_95_1000_16S);"
     converted = a.convertOriginalNewick(newick)
     print getLogLikelihood(tree(converted),a)
+
+Furthermore, to see the Newick string for the tree that was generated, but with the original taxa names:
+
+    print a.reinterpretTree(t) # print the Newick string with original taxa names
